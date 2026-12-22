@@ -22,4 +22,3 @@ An institutional-style **10-year portfolio construction and diversification stud
 Built for educational and research purposes only. Not investment advice.
 ```[cite: 5]
 
-Click the green **[New](https://github.com/new)** button to create it! After this one, the only project left from your CV package is the in-progress **Bullion Spot vs. Futures Arbitrage & Carry Cost Analysis (IIBX / USD Gold)**.
